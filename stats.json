@@ -1,25 +1,25 @@
 {
   "npm": {
-    "total": 17353,
-    "month": 3790
+    "total": 17392,
+    "month": 3767
   },
   "packagist": {
-    "total": 85116,
-    "month": 68
+    "total": 85120,
+    "month": 70
   },
   "stars": {
     "total": 30
   },
   "githubAssets": {
-    "total": 36
+    "total": 38
   },
-  "updatedAt": "2026-11-27T18:39:32Z",
+  "updatedAt": "2026-11-28T17:20:01Z",
   "packages": [
     {
       "name": "bd-board",
       "desc": "A local-first Beads issue board",
       "registry": "github",
-      "downloads": 23,
+      "downloads": 25,
       "stars": 11,
       "url": "https://github.com/jeanpfs/bd-board"
     },
@@ -27,7 +27,7 @@
       "name": "stock-images-mcp",
       "desc": "MCP server to search and download stock images from Pexels, Unsplash, and Pixabay",
       "registry": "npm",
-      "downloads": 12548,
+      "downloads": 12576,
       "stars": 6,
       "version": "2.0.1"
     },
@@ -43,7 +43,7 @@
       "name": "xd-extract",
       "desc": "Extract SVG vectors from Adobe XD share links and .xd files, with inventory and validation.",
       "registry": "npm",
-      "downloads": 907,
+      "downloads": 915,
       "stars": 1,
       "version": "0.2.3"
     },
@@ -140,18 +140,18 @@
   ],
   "history": {
     "npm": [
-      1081,
-      1134,
-      1463,
-      1611,
-      2149,
-      3047,
-      3528,
-      4346,
-      5322,
-      7596,
-      13863,
-      17353
+      1080,
+      1133,
+      1462,
+      1610,
+      2148,
+      3046,
+      3527,
+      4345,
+      5321,
+      7595,
+      13862,
+      17392
     ],
     "stars": [
       0,
