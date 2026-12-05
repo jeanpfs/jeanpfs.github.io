@@ -1,33 +1,33 @@
 {
   "npm": {
-    "total": 18300,
-    "month": 3856
+    "total": 19068,
+    "month": 4581
   },
   "packagist": {
-    "total": 85132,
-    "month": 71
+    "total": 85139,
+    "month": 78
   },
   "stars": {
-    "total": 31
+    "total": 32
   },
   "githubAssets": {
-    "total": 42
+    "total": 43
   },
-  "updatedAt": "2026-12-04T17:40:52Z",
+  "updatedAt": "2026-12-05T17:42:26Z",
   "packages": [
     {
       "name": "bd-board",
       "desc": "A local-first Beads issue board",
       "registry": "github",
       "downloads": 26,
-      "stars": 12,
+      "stars": 13,
       "url": "https://github.com/jeanpfs/bd-board"
     },
     {
       "name": "stock-images-mcp",
       "desc": "MCP server to search and download stock images from Pexels, Unsplash, and Pixabay",
       "registry": "npm",
-      "downloads": 13312,
+      "downloads": 14057,
       "stars": 6,
       "version": "2.0.1"
     },
@@ -43,7 +43,7 @@
       "name": "xd-extract",
       "desc": "Extract SVG vectors from Adobe XD share links and .xd files, with inventory and validation.",
       "registry": "npm",
-      "downloads": 955,
+      "downloads": 963,
       "stars": 1,
       "version": "0.2.3"
     },
@@ -51,7 +51,7 @@
       "name": "bossa",
       "desc": "Unofficial native macOS menu-bar app for Bose QC Ultra headphones (SwiftUI + Liquid Glass, Rust core)",
       "registry": "github",
-      "downloads": 13,
+      "downloads": 14,
       "stars": 1,
       "url": "https://github.com/jeanpfs/bossa"
     }
@@ -151,7 +151,7 @@
       7591,
       13858,
       17819,
-      18300
+      19068
     ],
     "stars": [
       0,
@@ -165,7 +165,7 @@
       14,
       25,
       31,
-      31
+      32
     ]
   }
 }
