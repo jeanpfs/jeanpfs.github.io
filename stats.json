@@ -1,25 +1,25 @@
 {
   "npm": {
-    "total": 23814,
-    "month": 6192
+    "total": 23913,
+    "month": 6188
   },
   "packagist": {
-    "total": 85167,
-    "month": 64
+    "total": 85171,
+    "month": 58
   },
   "stars": {
     "total": 34
   },
   "githubAssets": {
-    "total": 49
+    "total": 53
   },
-  "updatedAt": "2026-12-21T18:34:37Z",
+  "updatedAt": "2026-12-22T16:27:38Z",
   "packages": [
     {
       "name": "bd-board",
       "desc": "A local-first Beads issue board",
       "registry": "github",
-      "downloads": 32,
+      "downloads": 36,
       "stars": 14,
       "url": "https://github.com/jeanpfs/bd-board"
     },
@@ -27,7 +27,7 @@
       "name": "stock-images-mcp",
       "desc": "MCP server to search and download stock images from Pexels, Unsplash, and Pixabay",
       "registry": "npm",
-      "downloads": 16870,
+      "downloads": 16898,
       "stars": 6,
       "version": "2.0.1"
     },
@@ -43,7 +43,7 @@
       "name": "xd-extract",
       "desc": "Extract SVG vectors from Adobe XD share links and .xd files, with inventory and validation.",
       "registry": "npm",
-      "downloads": 1548,
+      "downloads": 1570,
       "stars": 1,
       "version": "0.2.3"
     },
@@ -57,6 +57,12 @@
     }
   ],
   "releases": [
+    {
+      "name": "bd-board",
+      "tag": "v0.3.0",
+      "date": "2026-12-21",
+      "url": "https://github.com/jeanpfs/bd-board/releases/tag/v0.3.0"
+    },
     {
       "name": "bd-board",
       "tag": "v0.2.0",
@@ -86,12 +92,6 @@
       "tag": "v0.2.3",
       "date": "2026-10-16",
       "url": "https://www.npmjs.com/package/xd-extract/v/0.2.3"
-    },
-    {
-      "name": "maestro-agent-mobile",
-      "tag": "v1.0.2",
-      "date": "2026-10-16",
-      "url": "https://www.npmjs.com/package/maestro-agent-mobile/v/1.0.2"
     }
   ],
   "repos": [
@@ -151,7 +151,7 @@
       7582,
       15055,
       19016,
-      23814
+      23913
     ],
     "stars": [
       0,
