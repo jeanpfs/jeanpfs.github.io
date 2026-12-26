@@ -1,19 +1,19 @@
 {
   "npm": {
-    "total": 24274,
-    "month": 6171
+    "total": 24323,
+    "month": 6061
   },
   "packagist": {
     "total": 85176,
-    "month": 63
+    "month": 60
   },
   "stars": {
     "total": 34
   },
   "githubAssets": {
-    "total": 54
+    "total": 55
   },
-  "updatedAt": "2026-12-25T16:12:12Z",
+  "updatedAt": "2026-12-26T15:29:56Z",
   "packages": [
     {
       "name": "bd-board",
@@ -27,7 +27,7 @@
       "name": "stock-images-mcp",
       "desc": "MCP server to search and download stock images from Pexels, Unsplash, and Pixabay",
       "registry": "npm",
-      "downloads": 17030,
+      "downloads": 17054,
       "stars": 6,
       "version": "2.0.1"
     },
@@ -43,7 +43,7 @@
       "name": "xd-extract",
       "desc": "Extract SVG vectors from Adobe XD share links and .xd files, with inventory and validation.",
       "registry": "npm",
-      "downloads": 1650,
+      "downloads": 1665,
       "stars": 1,
       "version": "0.2.3"
     },
@@ -151,7 +151,7 @@
       7582,
       15055,
       19016,
-      24274
+      24323
     ],
     "stars": [
       0,
